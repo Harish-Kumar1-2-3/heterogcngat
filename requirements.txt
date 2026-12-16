@@ -1,0 +1,10 @@
+# Minimum versions. The combination the test suite was last verified against is
+# recorded in the README; pin exactly for your own archival runs.
+numpy>=1.26
+pandas>=2.2
+scipy>=1.13
+scikit-learn>=1.5
+torch>=2.3
+torch-geometric>=2.5
+tabulate>=0.9
+pytest>=8.0
